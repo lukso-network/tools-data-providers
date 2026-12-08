@@ -1,5 +1,10 @@
 {
 	"name": "@lukso/data-provider-pinata",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lukso-network/tools-data-providers.git",
+		"directory": "packages/data-provider-pinata"
+	},
 	"version": "0.1.0",
 	"type": "module",
 	"sideEffects": false,

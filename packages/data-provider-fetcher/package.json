@@ -1,5 +1,10 @@
 {
 	"name": "@lukso/data-provider-fetcher",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lukso-network/tools-data-providers.git",
+		"directory": "packages/data-provider-fetcher"
+	},
 	"version": "0.2.0",
 	"sideEffects": false,
 	"license": "MIT",

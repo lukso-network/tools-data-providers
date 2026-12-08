@@ -1,5 +1,10 @@
 {
 	"name": "@lukso/data-provider-cascade",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lukso-network/tools-data-providers.git",
+		"directory": "packages/data-provider-cascade"
+	},
 	"version": "0.1.2",
 	"type": "module",
 	"sideEffects": false,
