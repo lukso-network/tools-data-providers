@@ -6,7 +6,7 @@ pragma solidity ^0.8.4;
 // TESTNET: 0x1690c1A6f5dc385d20139222567476F0A185f77a
 
 import {IERC725Y} from "ERC725/implementations/contracts/interfaces/IERC725Y.sol";
-import {LSP8IdentifiableDigitalAssetCore} from "lsp-smart-contracts/packages/lsp8-contracts/contracts/LSP8IdentifiableDigitalAssetCore.sol";
+import {LSP8IdentifiableDigitalAssetCore} from "@lukso/lsp8-contracts/contracts/LSP8IdentifiableDigitalAssetCore.sol";
 
 contract LSP2FetcherWithMulticall3 {
     struct Call {

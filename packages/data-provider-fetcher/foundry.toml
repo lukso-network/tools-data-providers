@@ -12,6 +12,7 @@ remappings = [
   "@lukso/lsp4-contracts/=lib/lsp-smart-contracts/packages/lsp4-contracts/",
   "@lukso/lsp5-contracts/=lib/lsp-smart-contracts/packages/lsp5-contracts/",
   "@lukso/lsp6-contracts/=lib/lsp-smart-contracts/packages/lsp6-contracts/",
+  "@lukso/lsp8-contracts/=lib/lsp-smart-contracts/packages/lsp8-contracts/",
   "@openzeppelin/=lib/openzeppelin/",
   "@erc725/smart-contracts=lib/ERC725/implementations/",
   "src/=src/",
