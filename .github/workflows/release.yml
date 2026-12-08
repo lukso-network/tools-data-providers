@@ -56,7 +56,7 @@ jobs:
 
       - name: Unit tests (no provider credentials)
         run: |
-          pnpm --filter jest-tests-node --filter jest-tests-browser test --testPathIgnorePatterns='-real\.spec\.ts$'
+          pnpm --filter jest-tests-node --filter jest-tests-browser run test --testPathIgnorePatterns='-real\.spec\.ts$'
           pnpm --filter @lukso/data-provider-fetcher test
 
   release-please:
