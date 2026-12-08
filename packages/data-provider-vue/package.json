@@ -1,5 +1,10 @@
 {
 	"name": "@lukso/data-provider-vue",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lukso-network/tools-data-providers.git",
+		"directory": "packages/data-provider-vue"
+	},
 	"version": "1.0.0",
 	"sideEffects": false,
 	"license": "MIT",

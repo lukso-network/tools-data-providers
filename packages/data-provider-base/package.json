@@ -1,5 +1,10 @@
 {
 	"name": "@lukso/data-provider-base",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lukso-network/tools-data-providers.git",
+		"directory": "packages/data-provider-base"
+	},
 	"version": "0.1.0",
 	"sideEffects": false,
 	"license": "MIT",
